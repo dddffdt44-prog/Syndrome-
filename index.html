@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Icon Features</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ffe0b2, #fff8e1);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #ff7043;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        .icon-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            justify-items: center;
+        }
+
+        .icon-card {
+            background-color: white;
+            width: 100px;
+            height: 100px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .icon-card:hover {
+            transform: scale(1.1);
+            background-color: #ffe0b2;
+        }
+
+        .icon-card img {
+            width: 50px;
+            height: 50px;
+            margin-bottom: 5px;
+        }
+
+        .icon-card p {
+            font-size: 0.8em;
+            text-align: center;
+            margin: 0;
+            color: #ff7043;
+        }
+
+        .feature-content {
+            display: none;
+            text-align: center;
+            padding: 15px;
+            margin: 10px auto;
+            width: 90%;
+            max-width: 500px;
+            background-color: #fff3e0;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            font-size: 1em;
+            color: #bf360c;
+        }
+    </style>
+</head>
+<body>
+
+    <header>🌟 Interactive Features</header>
+
+    <div class="icon-container">
+        <div class="icon-card" onclick="showFeature('feature1')">
+            <img src="https://img.icons8.com/color/48/000000/news.png" alt="News">
+            <p>News</p>
+        </div>
+        <div class="icon-card" onclick="showFeature('feature2')">
+            <img src="https://img.icons8.com/color/48/000000/settings.png" alt="Settings">
+            <p>Settings</p>
+        </div>
+        <div class="icon-card" onclick="showFeature('feature3')">
+            <img src="https://img.icons8.com/color/48/000000/health-checkup.png" alt="Health">
+            <p>Health</p>
+        </div>
+        <div class="icon-card" onclick="showFeature('feature4')">
+            <img src="https://img.icons8.com/color/48/000000/travel.png" alt="Travel">
+            <p>Travel</p>
+        </div>
+    </div>
+
+    <div id="feature1" class="feature-content">
+        📰 Latest news updates from around the world will appear here.
+    </div>
+    <div id="feature2" class="feature-content">
+        ⚙️ Customize your app settings and preferences.
+    </div>
+    <div id="feature3" class="feature-content">
+        🏥 Track your health tips and updates.
+    </div>
+    <div id="feature4" class="feature-content">
+        ✈️ Explore top travel destinations and guides.
+    </div>
+
+    <script>
+        function showFeature(id) {
+            // Hide all feature content first
+            const features = document.querySelectorAll('.feature-content');
+            features.forEach(f => f.style.display = 'none');
+
+            // Show the selected feature
+            document.getElementById(id).style.display = 'block';
+        }
+    </script>
+
+</body>
+</html>
